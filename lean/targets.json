@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222756-64E7-ReverseAndAddFrom196ReachesAPalindrome",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "42f7f910f0b550f5b8982c3284e21cd7c6e3592c95df5bce6b1d0baec854db69",
+      "source": {
+        "revision": "56bff5326c2ee7556951f4dc736db92c17f3512f",
+        "path": "README.md",
+        "sha256": "5c9c2bc54809b55be81954478216e11e0692a7491d05dd3e541adb48535b1bae",
+        "authors": [
+          "Martianus Frederic Ezerman",
+          "Bertrand Meyer",
+          "Patrick Solé"
+        ],
+        "locator": "Section 7, Additive Pairs, printed p. 11, the reverse-and-add paragraph and the paragraph immediately after Definition 18 beginning “While there is no proven Lychrel number known, the smallest candidate is 196”.",
+        "prior_credit": "Ezerman, Meyer and Solé document 196 as a Lychrel candidate. OEIS A006960 lists D. H. Lehmer’s 1938 item as an early reference. The original wording and first proposer are unverified. The Formal Conjectures catalog records the negative formulation as an open claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "Start at $196$. At each step, add the current number to its decimal digit reversal. Does the resulting sequence ever contain a palindrome?\n\n$$\na_0 = 196,\\qquad a_{k+1} = a_k + \\operatorname{rev}_{10}(a_k).\n$$\n\nThe question is whether $\\exists k \\in \\mathbb{N},\\ \\operatorname{rev}_{10}(a_k) = a_k$.",
+          "title": "The 196 Problem of Reaching a Palindrome",
+          "value": "A precise target fixes the starting number, the decimal reversal rule and the condition for reaching a palindrome. A proof would establish that some finite step reaches a palindrome. A disproof would establish that every step avoids palindromes."
+        },
+        "zh": {
+          "statement": "从 $196$ 出发。每一步都把当前的数与它的十进制数位逆序数相加。所得数列中是否会出现回文数？\n\n$$\na_0 = 196,\\qquad a_{k+1} = a_k + \\operatorname{rev}_{10}(a_k).\n$$\n\n也就是问 $\\exists k \\in \\mathbb{N},\\ \\operatorname{rev}_{10}(a_k) = a_k$ 是否成立。",
+          "title": "196 问题与回文数",
+          "value": "形式化固定了起始值、十进制数位逆序规则和回文判据。证明该命题可确认某个有限步会得到回文数。否证该命题可确认每一步都不会得到回文数。"
+        }
+      }
+    }
+  }
 }
